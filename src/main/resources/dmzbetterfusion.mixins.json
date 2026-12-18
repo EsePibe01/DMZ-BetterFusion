@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.esepibe.dmzbetterfusion.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dmzbetterfusion.refmap.json",
+  "mixins": [
+    "FusionLogicMixin"
+  ],
+  "client": [
+    "client.AuraRendererMixin",
+    "client.GodRitualShellEffectMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
